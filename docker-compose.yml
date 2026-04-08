@@ -1,0 +1,10 @@
+services:
+  cyberkit:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      CORS_ORIGINS: "*"
+      CYBERKIT_STATIC: /app/static
+      FLASK_DEBUG: "0"
+    restart: unless-stopped
